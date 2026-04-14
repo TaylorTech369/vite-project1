@@ -1,0 +1,61 @@
+body {
+  background-color: aliceblue;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* #tudo {
+  display: block;
+} */
+
+header {
+  background-color:darkturquoise;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+h1 {
+  color: aliceblue;
+}
+
+h3 {
+  background-color: darkturquoise;
+  width: 200px;
+  height: 100px;
+  margin: 10px;
+  color: aliceblue;
+}
+
+#caixas_imagens_h3 {
+  width: 200px;
+  height: 400px;
+}
+
+/* #caixas_links_h5 {} */
+
+h5 {
+  display: none;
+  color: blue;
+  text-decoration:underline;
+  cursor: pointer;
+}
+
+#caixa_video_h2 {
+  background-color: darkturquoise;
+  margin-top: 10px;
+  margin-left: 20px;
+  width: 400px;
+  height: 430px;
+}
+
+h2 {
+  color: aliceblue;
+}
+
+#caixas_imagens_video {
+  display: flex;
+  flex-direction: row;
+  width: 800px;
+  height: 800px;
+}

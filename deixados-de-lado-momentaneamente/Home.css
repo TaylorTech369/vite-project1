@@ -1,0 +1,87 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PALETA */
+:root {
+  --bg-dark: #140a1a;
+  --bg-gradient: linear-gradient(180deg, #140a1a, #2a1233);
+  --purple-main: #3b1f47;
+  --purple-soft: #5b2c6f;
+  --violet: #a855c1;
+  --light-violet: #d8b4f8;
+  --text-light: #f5e9ff;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  background-color: var(--purple-main);
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(168, 85, 193, 0.5);
+}
+
+/* TÍTULO */
+h1 {
+  color: var(--light-violet);
+  text-shadow:
+    0 0 5px var(--violet),
+    0 0 10px var(--violet),
+    0 0 20px var(--purple-soft);
+}
+
+/* CONTAINER */
+.container {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background-color: var(--purple-soft);
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(168, 85, 193, 0.4);
+  transition: 0.3s;
+}
+
+/* HOVER */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(216, 180, 248, 0.7);
+}
+
+/* BOTÃO */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+
+  background-color: var(--violet);
+  color: white;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--light-violet);
+  color: #1a0f1f;
+  box-shadow: 0 0 10px var(--light-violet);
+}
